@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0f294a">
   <meta name="description" content="Aplikasi Piket Libur Semester I TA 2026/2027 - SD Negeri Kapuk 01">
   <title>Piket Libur Semester I • SD Negeri Kapuk 01</title>
@@ -21,6 +21,7 @@
     html, body {
       width: 100%;
       height: 100%;
+      height: 100dvh;
       overflow: hidden;
       background-color: #0f294a;
       font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
@@ -79,6 +80,7 @@
     iframe {
       width: 100%;
       height: 100%;
+      height: 100dvh;
       border: none;
       display: block;
       background-color: #faf7f2;
@@ -94,12 +96,12 @@
     <div class="loader-sub">SD Negeri Kapuk 01 • Memuat aplikasi...</div>
   </div>
 
-  <!-- Embed Web App Google Apps Script dengan izin Kamera & GPS -->
+  <!-- Embed Web App Google Apps Script dengan izin Kamera & GPS yang valid -->
   <iframe
     id="appFrame"
     src="https://script.google.com/macros/s/AKfycbwfSdEc4d_rSrRshQ9Xuu-kDmhbZR7aiiqq_I2dUFpKhYjqc3SisXw73-fQ3sTVtAS8/exec"
     title="Aplikasi Piket Libur Semester I SD Negeri Kapuk 01"
-    allow="camera *; geolocation *; microphone *"
+    allow="camera 'src' https://script.google.com https://*.googleusercontent.com; geolocation 'src' https://script.google.com https://*.googleusercontent.com"
     allowfullscreen
     onload="hideLoader()">
   </iframe>
